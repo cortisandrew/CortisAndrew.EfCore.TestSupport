@@ -1,9 +1,8 @@
 // Copyright (c) 2020 Jon P Smith, GitHub: JonPSmith, web: http://www.thereformedprogrammer.net/
 // Licensed under MIT license. See License.txt in the project root for license information.
-
+using Xunit;
 using TestSupport.Attributes;
 using TestSupport.EfHelpers;
-using Xunit.Abstractions;
 
 namespace Test.UnitCommands
 {

@@ -1,10 +1,11 @@
 // Copyright (c) 2020 Jon P Smith, GitHub: JonPSmith, web: http://www.thereformedprogrammer.net/
 // Licensed under MIT license. See License.txt in the project root for license information.
 
+using System;
+using System.Text;
 using System.Threading;
 using TestSupport.EfHelpers;
 using Xunit;
-using Xunit.Abstractions;
 using Xunit.Extensions.AssertExtensions;
 
 namespace Test.UnitTests.TestSupport;
@@ -153,16 +154,31 @@ public class TestTimeThings(ITestOutputHelper output)
 
     private class MockOutput : ITestOutputHelper
     {
+        private readonly StringBuilder _output = new();
+
         public string LastWriteLine { get; private set; }
+
+        public string Output => _output.ToString();
+
+        public void Write(string message)
+        {
+            _output.Append(message);
+        }
+
+        public void Write(string format, params object[] args)
+        {
+            Write(string.Format(format, args));
+        }
 
         public void WriteLine(string message)
         {
             LastWriteLine = message;
+            _output.Append(message + Environment.NewLine);
         }
 
         public void WriteLine(string format, params object[] args)
         {
-            throw new System.NotImplementedException();
+            WriteLine(string.Format(format, args));
         }
     }
 }

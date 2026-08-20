@@ -13,7 +13,6 @@ using Microsoft.Extensions.Logging;
 using Test.Helpers;
 using TestSupport.EfHelpers;
 using Xunit;
-using Xunit.Abstractions;
 using Xunit.Extensions.AssertExtensions;
 
 namespace Test.UnitTests.TestDataLayer
