@@ -26,7 +26,7 @@
 	</ItemGroup>
 
   <PropertyGroup>
-    <PackageId>EfCore.TestSupport</PackageId>
+    <PackageId>CortisAndrew.EfCore.TestSupport</PackageId>
     <PackageVersion>10.0-CortisAndrew.1</PackageVersion>
     <Version>10.0-CortisAndrew.1</Version>
     <Authors>Jon P Smith</Authors>
