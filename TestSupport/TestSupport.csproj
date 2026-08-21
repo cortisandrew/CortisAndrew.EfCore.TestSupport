@@ -27,8 +27,8 @@
 
   <PropertyGroup>
     <PackageId>EfCore.TestSupport</PackageId>
-    <PackageVersion>10.0.0</PackageVersion>
-    <Version>10.0.0</Version>
+    <PackageVersion>10.0-CortisAndrew.1</PackageVersion>
+    <Version>10.0-CortisAndrew.1</Version>
     <Authors>Jon P Smith</Authors>
     <Description>Useful tools when unit testing applications that use Entity Framework Core. See readme file on github.</Description>
     <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
@@ -39,8 +39,8 @@
     <PackageTags>Entity Framework Core, xUnit</PackageTags>
     <IsPackable>true</IsPackable>
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
-    <ProjectUrl>https://github.com/JonPSmith/EfCore.TestSupport</ProjectUrl>
-    <RepositoryUrl>https://github.com/JonPSmith/EfCore.TestSupport</RepositoryUrl>
+    <ProjectUrl>https://github.com/cortisandrew/CortisAndrew.EfCore.TestSupport</ProjectUrl>
+    <RepositoryUrl>https://github.com/cortisandrew/CortisAndrew.EfCore.TestSupport</RepositoryUrl>
     <PackageIcon>EfCoreTestSupportNuGetIcon128.png</PackageIcon>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
   </PropertyGroup>
